@@ -63,9 +63,9 @@ Senha de todos: `senai123`
 | Página (URL) | Arquivo de URLs | Função na view | Model(s) usados | Template |
 |---|---|---|---|---|
 | `/chamados/` | chamados/urls.py | lista_chamados | chamado | templates/chamados/lista.html |
-| `/chamados/novo/` | chamados/novo/urls.py | novo_chamado | | |
-| `/` (painel) | | | | |
-| `/chamados/<id>/` | | | | |
+| `/chamados/novo/` |  |  |  |  |
+| `/` (painel) |  |  |  |  |
+| `/chamados/<id>/` |  |  |  |  |
 
 ### 3. Perguntas
 
@@ -73,11 +73,12 @@ Senha de todos: `senai123`
 
 
 2. Por que o model `Chamado` tem dois campos ligados ao model `User` (`solicitante` e `tecnico`)?
-
+_Porque o solicitante e quem solicita o chamado pra falar do problema, e o tecnico e quem aceita o chamado e resolve o problema_.
 
 3. Em qual arquivo fica o cabeçalho azul que aparece em todas as páginas?
 
+_O cabeçalho fica no arquivo "base.html_.
 
 4. Você percebeu algo estranho no sistema enquanto navegava? Anote aqui (vamos usar na próxima aula).
 
-_Sim, o nome de quem aceita o chamado fica o mesmo nome de quem faz a solicitação, só após o tecnico fechar o chamado que fica o nome correto_
+_Sim, o nome de quem aceita o chamado fica o mesmo nome de quem faz a solicitação, só após o tecnico fechar o chamado que fica o nome correto_.

@@ -1,0 +1,9 @@
+- O cartão que mostra "Em atendimento", está mostrando chamdos "Abertos"
+- Arquivos: chamados/urls.py
+- Função: painel (views) - linha 11
+
+- Code Smells encontrados:
+- variáveis que não diizem o que são - chamados/views.py - lista_chamados
+    -x, p, lst
+- repetição de renderização no return - chamados/views.py - lista_chamados
+- uso de mesma flag - chamados/teplates/chamados/lista_chamados.html - linhas 9 e 18
