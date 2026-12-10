@@ -48,7 +48,7 @@ Senha de todos: `senai123`
 
 ## Demanda 01 — Mapa da arquitetura
 
-**Responsável:** _escreva seu nome aqui_
+**Responsável:** _Danilo Alves Rodrigues_
 
 ### 1. Apps do projeto
 
@@ -56,20 +56,28 @@ Senha de todos: `senai123`
 |---|---|
 | `empresa` | |
 | `contas` | |
-| `chamados` | |
+| `chamados` | Onde se encontra todas as configurações e rotas do aplicativo _Chamados_|
 
 ### 2. Caminho de cada página
 
 | Página (URL) | Arquivo de URLs | Função na view | Model(s) usados | Template |
 |---|---|---|---|---|
-| `/chamados/` | | | | |
-| `/chamados/novo/` | | | | |
+| `/chamados/` | chamados/urls.py | lista_chamados | chamado | templates/chamados/lista.html |
+| `/chamados/novo/` | chamados/novo/urls.py | novo_chamado | | |
 | `/` (painel) | | | | |
 | `/chamados/<id>/` | | | | |
 
 ### 3. Perguntas
 
 1. Qual arquivo diz ao Django que as apps `empresa`, `contas` e `chamados` fazem parte do projeto?
+
+
 2. Por que o model `Chamado` tem dois campos ligados ao model `User` (`solicitante` e `tecnico`)?
+
+
 3. Em qual arquivo fica o cabeçalho azul que aparece em todas as páginas?
+
+
 4. Você percebeu algo estranho no sistema enquanto navegava? Anote aqui (vamos usar na próxima aula).
+
+_Sim, o nome de quem aceita o chamado fica o mesmo nome de quem faz a solicitação, só após o tecnico fechar o chamado que fica o nome correto_
